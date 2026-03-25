@@ -2,9 +2,10 @@ public class HelloWorld {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
 System.out.println("Hello, HITLER!");
-;System.out.println("Hello, SADAM!");
+System.out.println("Hello, SADAM!");
 System.out.println("Hello, RG MUGABE!");
 
+System.out.println("Hello, ZUMA!");
         
     }
 }
